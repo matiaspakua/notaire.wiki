@@ -19,4 +19,4 @@
 
 **Recursos**
 - [Repositorio Principal](https://github.com/matiaspakua/notaire)
-- [Issues](https://github.com/matiaspakua/notaire/issues)
+- [Dashboard Requerimientos](https://github.com/matiaspakua/notaire/issues)
