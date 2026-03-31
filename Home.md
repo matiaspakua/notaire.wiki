@@ -25,6 +25,41 @@ notaire/
 | Contenedores | Docker |
 | API Documentation | Swagger/OpenAPI |
 
+---
+
+## Documentación de Negocio
+
+La documentación de negocio está organizada en las siguientes secciones:
+
+| # | Sección | Descripción |
+|---|---------|-------------|
+| 00 | [Cronograma Proyecto](00_Cronograma_Proyecto) | Planification y cronograma del proyecto |
+| 01 | [RF - Requerimientos Funcionales](01_RF-Requerimientos-Funcionales) | Especificación de requisitos del sistema |
+| 02 | [IA - Identificación de Actores](02_IA-Identificacion-de-Actores) | Actores que interactúan con el sistema |
+| 03 | [CU - Casos de Uso](03_CU-Casos-de-Uso) | Casos de uso del sistema |
+| 04 | [MD - Modelo de Datos](04_MD-Modelo-de-Datos) | Modelo de datos y estructura de BD |
+| 05 | [PS - Progreso Sistema](05_PS-Progreso-Sistema) | Seguimiento del desarrollo |
+| 06 | [Manuales del Producto](06_Manuales-del-producto) | Manuales de usuario |
+| 07 | [EA - Proyecto Enterprise Architect](07_EA-Proyecto-Enterprise-Architect) | Diagramas y modelos EA |
+| 08 | [Aplicacion](08_Aplicacion) | Documentación de aplicación |
+| 09 | [Templates](09_templates) | Plantillas del sistema |
+
+### Requerimientos Funcionales (01_RF)
+
+Los requisitos funcionales incluyen:
+- Gestión de trámites
+- Administración de clientes
+- Administración de usuarios
+- Generación de índices
+- Generación de declaraciones juradas (DDJJ)
+- Administración de tablas y plantillas
+- Administración de folios y cuadernos
+- Gestión de inscripciones
+
+Ver: [01_RF - Requerimientos Funcionales](01_RF-Requerimientos-Funcionales)
+
+---
+
 ## Flujo de Desarrollo
 
 ### 1. Configuración Inicial
@@ -44,7 +79,7 @@ mvn clean install
 ### 2. Desarrollo de Funcionalidades
 
 1. **Requerimientos**: Issues en GitHub con label `requerimiento-funcional`
-2. **Casos de Uso**: Especificaciones en `docs/business/03_CU - Casos de Uso/`
+2. **Casos de Uso**: Especificaciones en [03_CU - Casos de Uso](03_CU-Casos-de-Uso)
 3. **Implementación**: Desarrollo en módulos `backend-api/` y `frontend-swing/`
 4. **Testing**: Tests unitarios e integración con JUnit 5
 
@@ -83,7 +118,7 @@ bash scripts/start.sh
 
 ## Recursos
 
-- [Documentación de Negocio](Business-Documentation)
+- [Repositorio Principal](https://github.com/matiaspakua/notaire)
 - [Plan de Refactoring](Refactoring-Plan)
 - [Setup de Desarrollo](Development-Setup)
 - [Requerimientos](https://github.com/matiaspakua/notaire/labels/requerimiento-funcional)
