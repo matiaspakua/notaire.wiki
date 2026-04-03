@@ -1,7 +1,28 @@
 # 02_IA - Identificación de Actores
 
-This section contains actor identification documentation for the Notarial Management System.
+## Actores del Sistema
 
-## Overview
+El sistema define los siguientes actores que interactúan con el Sistema de Administración de Escribanía:
 
-The Actor Identification analysis defines all the users and systems that interact with the notarial system.
+### Persona
+Una persona que se acerca para solicitar información/presupuestos. No es un Cliente. Contiene un conjunto de datos mínimos.
+
+### Cliente
+Aquella persona que quiere realizar o ya ha realizado trámites en la escribanía. Contiene toda la información de una persona.
+
+### Escribano
+Administra los trámites, redacta y firma (autoriza) escrituras y actas. Administra folios.
+
+### Recepcionista
+Emite información sobre los trámites y genera presupuestos. Se encarga de los ABM básico (clientes, personas, etc.)
+
+### Gestor (Gestora)
+Inicia y controla los trámites.
+
+---
+
+## Referencias
+
+Relacionado con:
+- [[03_CU-Casos-de-Uso|Casos de Uso]] — especificación de los flujos en los que participan estos actores
+- [[01_RF-Requerimientos-Funcionales|Requerimientos Funcionales]] — requisitos del sistema identificados por actor
