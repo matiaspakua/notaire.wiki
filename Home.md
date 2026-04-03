@@ -116,9 +116,25 @@ mvn jacoco:report
 bash scripts/start.sh
 ```
 
+## Documentación de Desarrollo
+
+Guías y referencias para desarrolladores:
+
+| Documento | Descripción |
+|-----------|-------------|
+| [Development Setup](Development-Setup) | Configuración del ambiente de desarrollo |
+| [Refactoring Plan](Refactoring-Plan) | Roadmap de migración monolito a microservicios |
+| [Plan de Acción](PLAN) | Acciones pendientes y prioridades (Marzo 2026) |
+| [Plan Técnico JPA](PLANO_REFACTORING) | Migración de JpaControllers a Spring Data JPA |
+| [DevSecOps Pipeline](DevSecOps-Pipeline) | Documentación de CI/CD y seguridad |
+| [Contributing](CONTRIBUTING) | Guía de contribución |
+| [Security Policy](SECURITY) | Políticas y prácticas de seguridad |
+| [Agent Sessions](Agent-Sessions) | Registro de sesiones de agentes IA |
+
 ## Recursos
 
 - [Repositorio Principal](https://github.com/matiaspakua/notaire)
-- [Plan de Refactoring](Refactoring-Plan)
-- [Setup de Desarrollo](Development-Setup)
-- [Requerimientos](https://github.com/matiaspakua/notaire/labels/requerimiento-funcional)
+- [Issues / Requerimientos](https://github.com/matiaspakua/notaire/issues)
+- [GitHub Actions](https://github.com/matiaspakua/notaire/actions)
+- [Packages / Docker](https://github.com/matiaspakua/notaire/pkgs/container/notaire%2Fbackend)
+- [Swagger API Docs](http://localhost:8080/swagger-ui.html) (requiere estar ejecutando)
