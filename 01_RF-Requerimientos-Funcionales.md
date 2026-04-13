@@ -4,7 +4,7 @@ This section contains the functional requirements for the Notarial Management Sy
 
 ## Contents
 
-- [RS - Relevamiento del Sistema](./01_RF-Requerimientos-Funcionales/RS-Relevamiento-del-Sistema.md)
+- [RS - Relevamiento del Sistema](https://github.com/wiki/matiaspakua/notaire/01_RF-Requerimientos-Funcionales/RS-Relevamiento-del-Sistema.md)
 - [SRS - Especificacion de Requerimientos](./01_RF-Requerimientos-Funcionales/SRS-Especificacion-de-Requerimientos.md)
 - [requerimientos.csv](requerimientos.csv)
 
